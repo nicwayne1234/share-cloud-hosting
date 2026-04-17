@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shared Hosting Pro Site</title>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: #f4f4f4;
+}
+
+header {
+background: #0073e6;
+color: white;
+padding: 15px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+nav a {
+color: white;
+margin: 0 10px;
+text-decoration: none;
+font-weight: bold;
+}
+
+nav a:hover {
+text-decoration: underline;
+}
+
+.hero {
+background: linear-gradient(to right, #0073e6, #00c6ff);
+color: white;
+padding: 60px 20px;
+text-align: center;
+}
+
+.hero button {
+margin-top: 15px;
+padding: 10px 20px;
+border: none;
+background: #ff6600;
+color: white;
+cursor: pointer;
+}
+
+.container {
+padding: 40px;
+}
+
+.services {
+display: flex;
+gap: 20px;
+flex-wrap: wrap;
+justify-content: center;
+}
+
+.card {
+background: white;
+padding: 20px;
+width: 250px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
+}
+
+.pricing {
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.price-box {
+background: #fff;
+padding: 20px;
+width: 250px;
+border-radius: 8px;
+text-align: center;
+border: 2px solid #0073e6;
+}
+
+form {
+max-width: 400px;
+margin: auto;
+display: flex;
+flex-direction: column;
+}
+
+form input, form textarea {
+margin: 10px 0;
+padding: 10px;
+}
+
+form button {
+padding: 10px;
+background: #0073e6;
+color: white;
+border: none;
+}
+
+footer {
+background: #333;
+color: white;
+text-align: center;
+padding: 15px;
+margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+.services, .pricing {
+flex-direction: column;
+align-items: center;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>My Hosting Site</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#pricing">Pricing</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Fast & Affordable Shared Hosting</h1>
+<p>Perfect solution for small websites and beginners</p>
+<button onclick="showAlert()">Get Started</button>
+</section>
+
+<section class="container" id="services">
+<h2 style="text-align:center;">Our Services</h2>
+<div class="services">
+<div class="card">
+<h3>Shared Hosting</h3>
+<p>Affordable hosting for small websites.</p>
+</div>
+<div class="card">
+<h3>Domain Setup</h3>
+<p>Get your website online quickly.</p>
+</div>
+<div class="card">
+<h3>24/7 Support</h3>
+<p>We are always here to help.</p>
+</div>
+</div>
+</section>
+
+<section class="container" id="pricing">
+<h2 style="text-align:center;">Pricing Plans</h2>
+<div class="pricing">
+<div class="price-box">
+<h3>Basic</h3>
+<p>$3/month</p>
+<p>1 Website</p>
+</div>
+<div class="price-box">
+<h3>Standard</h3>
+<p>$5/month</p>
+<p>5 Websites</p>
+</div>
+<div class="price-box">
+<h3>Premium</h3>
+<p>$10/month</p>
+<p>Unlimited Websites</p>
+</div>
+</div>
+</section>
+
+<section class="container" id="contact">
+<h2 style="text-align:center;">Contact Us</h2>
+<form onsubmit="return submitForm()">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea placeholder="Your Message" required></textarea>
+<button type="submit">Send</button>
+</form>
+<p id="formMessage" style="text-align:center;"></p>
+</section>
+
+<footer>
+<p>© 2026 Shared Hosting Website | All Rights Reserved</p>
+</footer>
+
+<script>
+function showAlert() {
+alert("Welcome! This site is hosted on shared hosting.");
+}
+
+function submitForm() {
+document.getElementById("formMessage").innerHTML =
+"Message sent successfully!";
+return false;
+}
+</script>
+
+</body>
+</html>
